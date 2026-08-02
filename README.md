@@ -10,6 +10,8 @@ This project analyzes sales performance using pivot-based dashboarding technique
 
 <img width="862" height="589" alt="image" src="https://github.com/user-attachments/assets/4c2b993f-0084-4073-853d-41703041e524" />
 
+Product Sales Dashboard
+
 ## 📦 Dataset Summary
 
 * 💰 Total Sales: ₹18.4M+
